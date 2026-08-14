@@ -89,8 +89,8 @@ Application Flutter + Firebase de suivi de présence.
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=KOURBISSE01&show_icons=true&theme=radical&count_private=true" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KOURBISSE01&langs_count=6&layout=compact&theme=radical" />
+  <img height="160em" src="images/github-stats.svg" alt="GitHub Stats" />
+  <img height="160em" src="images/top-langs.svg" alt="Top Langues" />
 </div>
 
 ---
