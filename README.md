@@ -1,11 +1,14 @@
 <div align="center">
 
 <h1 align="center">Aymane KOURBISSE</h1>
-<h3 align="center">Développeur IA & Applications — Casablanca, Maroc 🇲🇦</h3>
+<h3 align="center">Étudiant en Master d’Excellence en Intelligence Artificielle</h3>
+<p align="center"><strong>AI &amp; GenAI · Machine Learning · RAG · LLM · Computer Vision · AI Agents</strong></p>
+<p align="center">Développeur IA &amp; Applications — Casablanca, Maroc 🇲🇦</p>
 
 <p align="center">
   <a href="mailto:Aymane.kourbisse@gmail.com"><img src="https://img.shields.io/badge/Email-Aymane.kourbisse%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://kourbisse01.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20site-22d3ee?style=for-the-badge&logo=about.me&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/aymane-kourbisse/"><img src="https://img.shields.io/badge/LinkedIn-Aymane%20KOURBISSE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Aymane KOURBISSE" /></a>
   <a href="https://github.com/KOURBISSE01"><img src="https://img.shields.io/badge/GitHub-@KOURBISSE01-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
@@ -13,15 +16,30 @@
   <img src="https://komarev.com/ghpvc/?username=KOURBISSE01&style=flat-square&color=blue" alt="visites" />
 </p>
 
+</div>
+
 ---
 
 ## 👋 À propos
 
-Développeur IA junior spécialisé en **Intelligence Artificielle, Machine Learning et GenAI**, avec une expérience pratique en **RAG, LLM, Computer Vision et AI Agents**.
+Diplômé d’une **Licence d’Excellence en Intelligence Artificielle à la FSBM, Casablanca**, je suis actuellement en **première année de Master d’Excellence en IA**.
 
-🏆 **2ᵉ place — Build with Gemma Hackathon 2026** : solution combinant Google Gemma, YOLOv8-Seg, RAG et architecture Multi-Agents.
+Je me spécialise dans le **Machine Learning, la GenAI, les AI Agents et le développement d’applications intelligentes**. Je combine IA, web et mobile pour transformer les données en décisions et créer des solutions concrètes.
 
-Responsable de la cellule informatique du **Club des Jeunes Motivés**, je conçois des chatbots, applications mobiles et solutions d'automatisation. **Actuellement à la recherche d'un stage / alternance en IA.** 👀
+Responsable de la cellule IT du **Club des Jeunes Motivés**, je conçois des chatbots, des applications mobiles et des solutions d’automatisation. Curieux, créatif et autonome, j’aime travailler en équipe.
+
+---
+
+## 🏆 Expériences marquantes
+
+- 🥈 **2ᵉ place au hackathon « Build with Gemma 2026 »**, avec **NutriVision**, un assistant nutritionnel IA combinant vision par ordinateur, analyse nutritionnelle et recommandations personnalisées.
+- 🤝 **Participation au hackathon GoMyCode × NVIDIA.**
+
+---
+
+## 🎯 Objectif professionnel
+
+Je recherche un **stage ou une alternance en IA et développement d’applications**, et reste ouvert à un **poste dans ces domaines**. Intéressé par l’IA, le web ou le mobile ? [Échangeons sur LinkedIn](https://www.linkedin.com/in/aymane-kourbisse/) !
 
 ---
 
@@ -44,13 +62,19 @@ Responsable de la cellule informatique du **Club des Jeunes Motivés**, je conç
   <img src="https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white" />
 </p>
 
-**IA** · Machine Learning · Deep Learning · LSTM · Rasa · NLP · RAG · Computer Vision
+**IA & ML** : Machine Learning · Deep Learning · LSTM · TensorFlow · Scikit-learn · Computer Vision · NLP
+
+**GenAI & Agents** : LLM · RAG · LangGraph · Gemini · Gemma · Rasa · Groq · sentence-transformers
 
 **Langages** : Python · C · C++ · Java · Kotlin · JavaScript · SQL
 
+**Web & Mobile** : React · Node.js · Flask · Flutter · Expo
+
 **Data** : NumPy · Pandas · Matplotlib · Power BI · Data Visualization
 
-**Bases de données** : Oracle SQL · Firebase
+**Bases de données** : PostgreSQL · Firebase / Firestore · ChromaDB · Oracle SQL
+
+**Outils & Automatisation** : n8n · Selenium · Git · Linux · Docker
 
 ---
 
@@ -58,28 +82,39 @@ Responsable de la cellule informatique du **Club des Jeunes Motivés**, je conç
 
 <div align="center">
 
-### 🌫️ Prédiction Qualité de l'Air (PM2.5)
-Modèle **LSTM** anticipant les pics de pollution à Delhi, avec système d'alerte AQI.
+### 🏥 NAJDDA — Plateforme médicale multi-agents
+Plateforme basée sur **LangGraph + Gemini**, avec des modules de triage, d’aide au diagnostic, de pharmacie, de grossesse, de pédiatrie et d’allergies.
+
+Réponses en **arabe, darija, français et anglais**, avec un mode urgence intégrant **SOS et WhatsApp via n8n**.
+
+**Stack** : LangGraph · Gemini · Node.js · React · Expo · PostgreSQL · n8n
+
+### 🥈 NutriVision — Assistant nutritionnel IA multi-agents
+Détection de **70 plats marocains avec YOLOv8**, analyse nutritionnelle avec **Gemma 4B** et recommandations tenant compte des conditions de santé.
+
+**Stack** : YOLOv8 · Gemma · RAG / ChromaDB · React · Flask · Firebase
+
+[→ Voir le projet](https://github.com/KOURBISSE01/NutriVision)
+
+### 🌫️ Prédiction de la qualité de l’air (PM2.5)
+Prédiction des concentrations de **PM2.5 à Delhi avec un modèle LSTM**, imputation des valeurs manquantes par **MICE** et système d’alertes **AQI**.
+
+**Stack** : Python · TensorFlow · Scikit-learn · Pandas
 
 [→ Voir le projet](https://github.com/KOURBISSE01/Pr-diction-de-la-Qualit-de-l-Air-par-Deep-Learning)
 
-### 🥈 AI Agent Multi-Agents — Hackathon
-Reconnaissance de plats marocains (YOLOv8-Seg) + recommandations nutritionnelles (Gemma + RAG).
-
-[→ Voir le projet](https://github.com/KOURBISSE01/agent_hacktlon)
-
 ### 💬 Chatbot WhatsApp Intelligent (FSBM)
-Assistant universitaire basé sur **Rasa + RAG + Groq**.
+Assistant universitaire WhatsApp basé sur **Rasa**, avec un pipeline **RAG** utilisant **ChromaDB, sentence-transformers et Groq** pour répondre aux questions sur la vie universitaire à la FSBM.
 
 [→ Voir le projet](https://github.com/KOURBISSE01/Chatbot-Intelligent-WhatsApp-FSBM)
 
 ### 🤖 Automatisation RPA & Bot WhatsApp
-Envoi automatisé de convocations (Selenium + Pandas).
+Envoi automatisé de convocations personnalisées avec **Selenium + Pandas**, pour simplifier le traitement des données et les tâches administratives du club.
 
 [→ Voir le projet](https://github.com/KOURBISSE01/Automatisation-RPA-Bot-WhatsApp)
 
 ### 📱 App Mobile — Gestion d'événements QR Code
-Application Flutter + Firebase de suivi de présence.
+Application **Flutter + Firebase** de gestion événementielle et de suivi des présences par **codes QR**.
 
 [→ Voir le projet](https://github.com/KOURBISSE01/Application-Mobile-de-Gestion-v-nementielle)
 </div>
@@ -100,6 +135,7 @@ Application Flutter + Firebase de suivi de présence.
 - 📧 **Email** : [Aymane.kourbisse@gmail.com](mailto:Aymane.kourbisse@gmail.com)
 - 📱 **Téléphone** : 06 57 94 93 75
 - 💼 **GitHub** : [KOURBISSE01](https://github.com/KOURBISSE01)
+- 🔗 **LinkedIn** : [Aymane KOURBISSE](https://www.linkedin.com/in/aymane-kourbisse/)
 
 ---
 
