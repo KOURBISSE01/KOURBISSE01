@@ -33,7 +33,7 @@ Responsable de la cellule IT du **Club des Jeunes Motivés**, je conçois des ch
 ## 🏆 Expériences marquantes
 
 - 🥈 **2ᵉ place au hackathon « Build with Gemma 2026 »**, avec **NutriVision**, un assistant nutritionnel IA combinant vision par ordinateur, analyse nutritionnelle et recommandations personnalisées.
-- 🤝 **Participation au hackathon GoMyCode × NVIDIA.**
+- 🤝 **Participation au hackathon GoMyCode × NVIDIA**, avec **NAJDDA**, une plateforme médicale multi-agents.
 
 ---
 
