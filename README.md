@@ -89,6 +89,8 @@ Réponses en **arabe, darija, français et anglais**, avec un mode urgence inté
 
 **Stack** : LangGraph · Gemini · Node.js · React · Expo · PostgreSQL · n8n
 
+[→ Voir le projet](https://github.com/BLD933/najdda)
+
 ### 🥈 NutriVision — Assistant nutritionnel IA multi-agents
 Détection de **70 plats marocains avec YOLOv8**, analyse nutritionnelle avec **Gemma 4B** et recommandations tenant compte des conditions de santé.
 
