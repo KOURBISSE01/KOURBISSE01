@@ -34,6 +34,7 @@ Responsable de la cellule IT du **Club des Jeunes Motivés**, je conçois des ch
 
 - 🥈 **2ᵉ place au hackathon « Build with Gemma 2026 »**, avec **NutriVision**, un assistant nutritionnel IA combinant vision par ordinateur, analyse nutritionnelle et recommandations personnalisées.
 - 🤝 **Participation au hackathon GoMyCode × NVIDIA**, avec **NAJDDA**, une plateforme médicale multi-agents.
+- 🚀 **NASA Space Apps Challenge 2026**, avec **LUNAPOLE**, pour le défi **CLPS Lunar Mission Browser**.
 
 ---
 
@@ -97,6 +98,15 @@ Détection de **70 plats marocains avec YOLOv8**, analyse nutritionnelle avec **
 **Stack** : YOLOv8 · Gemma · RAG / ChromaDB · React · Flask · Firebase
 
 [→ Voir le projet](https://github.com/KOURBISSE01/NutriVision)
+
+### 🌕 LUNAPOLE — NASA Space Apps Challenge 2026
+Prototype de planification de l’**éclairement solaire** et de la **visibilité directe de la Terre au pôle Sud lunaire**, à partir de la topographie **LOLA** et des éphémérides **NASA NAIF/SPICE**.
+
+Prise en compte du relief, de la courbure lunaire et de la libration, avec une interface web de visualisation du terrain.
+
+**Stack** : Python · NumPy · SpiceyPy / SPICE · Rasterio · JavaScript · Three.js
+
+[→ Voir le projet](https://github.com/nasa-space-apps-2026/lunapole)
 
 ### 🌫️ Prédiction de la qualité de l’air (PM2.5)
 Prédiction des concentrations de **PM2.5 à Delhi avec un modèle LSTM**, imputation des valeurs manquantes par **MICE** et système d’alertes **AQI**.
