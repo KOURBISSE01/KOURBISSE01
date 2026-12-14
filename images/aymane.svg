@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 268" width="1120" height="268" role="img" aria-labelledby="title desc">
+  <title id="title">Aymane KOURBISSE — Du modèle à l’application.</title>
+  <desc id="desc">Intelligence artificielle à Casablanca, Maroc. Un réseau de points dessine une étoile inspirée du zellige marocain.</desc>
+  <defs>
+    <radialGradient id="ink" cx="80%" cy="45%" r="78%">
+      <stop stop-color="#123d48"/>
+      <stop offset=".52" stop-color="#0b2234"/>
+      <stop offset="1" stop-color="#091627"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.15" fill="#9bded7" opacity=".3"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+    <mask id="grid"><rect x="560" width="560" height="268" fill="url(#fade)"/></mask>
+    <clipPath id="edges"><rect width="1120" height="268" rx="22"/></clipPath>
+    <g id="petal" stroke-linejoin="round">
+      <path d="M0 -26 L-32 -77 L0 -109 L32 -77 Z" fill="#1ac9ae" fill-opacity=".09" stroke="#5fe2c8" stroke-width="1.6"/>
+      <path d="M0 -26 V-109 M-32 -77 H32 M0 -109 L-54 -131 -77 -77 M0 -109 L54 -131 77 -77" fill="none" stroke="#6cdad3" stroke-opacity=".55"/>
+      <path d="M-32 -77 0 -154 32 -77 M0 -109 0 -213 M-54 -131 0 -154 54 -131" fill="none" stroke="#82c3cf" stroke-opacity=".31"/>
+      <circle cy="-109" r="5" fill="#ffd397"/>
+      <circle cy="-77" r="2.7" fill="#70e4d4"/>
+      <circle cx="32" cy="-77" r="3.6" fill="#85f4df"/>
+      <circle cy="-26" r="3" fill="#dbfffa"/>
+      <circle cy="-154" r="3" fill="#69c0bd"/>
+    </g>
+    <g id="pair"><use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(45)"/></g>
+  </defs>
+  <g clip-path="url(#edges)">
+    <rect width="1120" height="268" fill="url(#ink)"/>
+    <rect width="1120" height="268" fill="url(#dots)" mask="url(#grid)"/>
+    <g transform="translate(910 134)">
+      <circle r="183" stroke="#78bdc8" stroke-opacity=".21" fill="none"/>
+      <circle r="130" stroke="#a4dedc" stroke-opacity=".42" stroke-dasharray="1 6" fill="none"/>
+      <use xlink:href="#pair"/><use xlink:href="#pair" transform="rotate(90)"/>
+      <use xlink:href="#pair" transform="rotate(180)"/><use xlink:href="#pair" transform="rotate(270)"/>
+      <path d="M0 -26 18 -18 26 0 18 18 0 26 -18 18 -26 0 -18 -18Z" fill="none" stroke="#a0f6eb"/>
+      <path d="M0 -14 4 -4 14 0 4 4 0 14 -4 4 -14 0 -4 -4Z" fill="#ffd397"/>
+    </g>
+    <g font-family="'Segoe UI', Arial, sans-serif">
+      <text x="57" y="66" fill="#7cebd3" font-size="19" font-weight="600" letter-spacing="3">IA  /  CASABLANCA, MAROC</text>
+      <text x="54" y="148" fill="#f7fbff" font-size="65" font-weight="700" letter-spacing="-2">Aymane KOURBISSE</text>
+      <text x="57" y="207" fill="#d2e2ef" font-size="34">Du modèle à l’application<tspan fill="#ffd397" font-weight="700">.</tspan></text>
+    </g>
+  </g>
+</svg>
