@@ -4,9 +4,9 @@
 <text x="18" y="32" text-anchor="start" font-size="18" fill="#60e3c5">Mes 12 derniers mois</text>
 <path d="M18 46H382" stroke="#325471"/>
 <text x="18" y="76" text-anchor="start" font-size="14" fill="#e5f2ff">Contributions</text>
-<text x="382" y="76" text-anchor="end" font-size="17" fill="#60e3c5">91</text>
+<text x="382" y="76" text-anchor="end" font-size="17" fill="#60e3c5">92</text>
 <text x="18" y="112" text-anchor="start" font-size="14" fill="#e5f2ff">Commits</text>
-<text x="382" y="112" text-anchor="end" font-size="17" fill="#ffbf81">76</text>
+<text x="382" y="112" text-anchor="end" font-size="17" fill="#ffbf81">77</text>
 <text x="18" y="148" text-anchor="start" font-size="14" fill="#e5f2ff">Dépôts avec des commits</text>
 <text x="382" y="148" text-anchor="end" font-size="17" fill="#92bcff">14</text>
 <text x="18" y="184" text-anchor="start" font-size="14" fill="#e5f2ff">Pull requests</text>

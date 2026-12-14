@@ -4,28 +4,28 @@
 <text x="18" y="32" text-anchor="start" font-size="18" fill="#60e3c5">Langages · volume de code</text>
 <path d="M18 46H382" stroke="#325471"/>
 <text x="18" y="69" text-anchor="start" font-size="13" fill="#e5f2ff">Python</text>
-<text x="382" y="69" text-anchor="end" font-size="13" fill="#60e3c5">40,6%</text>
+<text x="382" y="69" text-anchor="end" font-size="13" fill="#60e3c5">40,9%</text>
 <path d="M159 64h150" stroke="#203b54" stroke-width="7"/>
-<path d="M159 64h60.86" stroke="#60e3c5" stroke-width="7"/>
+<path d="M159 64h61.41" stroke="#60e3c5" stroke-width="7"/>
 <text x="18" y="92" text-anchor="start" font-size="13" fill="#e5f2ff">Dart</text>
-<text x="382" y="92" text-anchor="end" font-size="13" fill="#ffbf81">13,9%</text>
+<text x="382" y="92" text-anchor="end" font-size="13" fill="#ffbf81">13,8%</text>
 <path d="M159 87h150" stroke="#203b54" stroke-width="7"/>
-<path d="M159 87h20.86" stroke="#ffbf81" stroke-width="7"/>
+<path d="M159 87h20.73" stroke="#ffbf81" stroke-width="7"/>
 <text x="18" y="115" text-anchor="start" font-size="13" fill="#e5f2ff">JavaScript</text>
-<text x="382" y="115" text-anchor="end" font-size="13" fill="#92bcff">13,3%</text>
+<text x="382" y="115" text-anchor="end" font-size="13" fill="#92bcff">13,2%</text>
 <path d="M159 110h150" stroke="#203b54" stroke-width="7"/>
-<path d="M159 110h19.89" stroke="#92bcff" stroke-width="7"/>
+<path d="M159 110h19.77" stroke="#92bcff" stroke-width="7"/>
 <text x="18" y="138" text-anchor="start" font-size="13" fill="#e5f2ff">HTML</text>
 <text x="382" y="138" text-anchor="end" font-size="13" fill="#ff9985">12,1%</text>
 <path d="M159 133h150" stroke="#203b54" stroke-width="7"/>
-<path d="M159 133h18.21" stroke="#ff9985" stroke-width="7"/>
+<path d="M159 133h18.09" stroke="#ff9985" stroke-width="7"/>
 <text x="18" y="161" text-anchor="start" font-size="13" fill="#e5f2ff">TypeScript</text>
 <text x="382" y="161" text-anchor="end" font-size="13" fill="#c9acff">7,6%</text>
 <path d="M159 156h150" stroke="#203b54" stroke-width="7"/>
-<path d="M159 156h11.44" stroke="#c9acff" stroke-width="7"/>
+<path d="M159 156h11.37" stroke="#c9acff" stroke-width="7"/>
 <text x="18" y="184" text-anchor="start" font-size="13" fill="#e5f2ff">Autres</text>
-<text x="382" y="184" text-anchor="end" font-size="13" fill="#96dce9">12,5%</text>
+<text x="382" y="184" text-anchor="end" font-size="13" fill="#96dce9">12,4%</text>
 <path d="M159 179h150" stroke="#203b54" stroke-width="7"/>
-<path d="M159 179h18.74" stroke="#96dce9" stroke-width="7"/>
+<path d="M159 179h18.63" stroke="#96dce9" stroke-width="7"/>
 <text x="18" y="218" text-anchor="start" font-size="11" fill="#b4c9df">Dépôts publics · hors forks et notebooks</text>
 </svg>
