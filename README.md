@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  En <strong>Master d’Excellence en IA</strong> à Casablanca, je développe des applications qui reconnaissent des plats marocains, répondent aux étudiants et explorent les prix des annonces.<br>
+  En <strong>Master d’Excellence en IA</strong> à Casablanca, je développe des applications qui reconnaissent des plats marocains, répondent aux étudiants et cartographient l’ensoleillement sur la Lune.<br>
   Je cherche un <strong>stage ou une alternance en IA appliquée</strong>.
 </p>
 
@@ -23,13 +23,13 @@
 <p align="center">
   <a href="https://github.com/BLD933/NutriVision"><img src="images/nutrivision.svg" width="264" alt="NutriVision · 2ᵉ au hackathon Build with Gemma 2026. Détection de 70 catégories de plats marocains avec YOLOv8 et analyse nutritionnelle avec Gemma."></a>
   <a href="https://github.com/KOURBISSE01/Chatbot-Intelligent-WhatsApp-FSBM"><img src="images/fsbm.svg" width="264" alt="Assistant WhatsApp de la FSBM · Mon projet de fin d’études associe Rasa et la recherche documentaire avec ChromaDB et Groq."></a>
-  <a href="https://github.com/KOURBISSE01/marche-maroc"><img src="images/marche.svg" width="264" alt="Marchés du Maroc · Estimation et explication des prix des annonces automobiles et immobilières avec scikit-learn et Streamlit."></a>
+  <a href="https://github.com/nasa-space-apps-2026/lunapole"><img src="images/lunapole.svg" width="264" alt="LUNAPOLE · NASA Space Apps Challenge 2026. Notre équipe a cartographié l’ensoleillement et la visibilité de la Terre au pôle Sud lunaire avec Python, SPICE et Three.js."></a>
 </p>
 
 <details>
-<summary><strong>Six autres projets, de l’imagerie médicale à l’exploration lunaire</strong></summary>
+<summary><strong>Six autres projets, de l’imagerie médicale au marché immobilier marocain</strong></summary>
 
-- [LUNAPOLE](https://github.com/nasa-space-apps-2026/lunapole) · Carte de l’ensoleillement et de la visibilité de la Terre au pôle Sud lunaire, réalisée en équipe pour le NASA Space Apps Challenge 2026.
+- [Marchés du Maroc](https://github.com/KOURBISSE01/marche-maroc) · Deux modèles estiment et expliquent les prix des annonces automobiles et immobilières avec scikit-learn et Streamlit.
 - [NAJDDA](https://github.com/BLD933/najdda) · Prototype d’orientation en santé en darija, arabe, français et anglais, développé en équipe au hackathon GoMyCode × NVIDIA.
 - [BraTS Tumor Agent](https://github.com/KOURBISSE01/brats-tumor-agent) · Extraction de 11 biomarqueurs à partir de segmentations 3D d’IRM cérébrales.
 - [Qualité de l’air à Delhi](https://github.com/KOURBISSE01/Pr-diction-de-la-Qualit-de-l-Air-par-Deep-Learning) · Prévision des concentrations de particules fines PM2,5 avec un réseau LSTM.
