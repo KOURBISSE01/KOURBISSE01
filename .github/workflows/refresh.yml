@@ -1,0 +1,36 @@
+name: Actualiser le profil
+on:
+  schedule:
+    - cron: '23 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Actualiser les trois cartes GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 refresh.py
+          files=(images/activite.svg images/github-stats.svg images/top-langs.svg)
+          if git diff --quiet -- "${files[@]}"; then exit 0; fi
+          jq -n --arg repo "$GITHUB_REPOSITORY" --arg branch "$GITHUB_REF_NAME" --arg sha "$GITHUB_SHA" \
+            --rawfile activity "${files[0]}" --rawfile stats "${files[1]}" --rawfile languages "${files[2]}" '
+            {query: "mutation($input: CreateCommitOnBranchInput!) { createCommitOnBranch(input: $input) { commit { url } } }",
+             variables: {input: {
+               branch: {repositoryNameWithOwner: $repo, branchName: $branch}, expectedHeadOid: $sha,
+               message: {headline: "Actualiser les statistiques du profil"},
+               fileChanges: {additions: [
+                 {path: "images/activite.svg", contents: ($activity | @base64)},
+                 {path: "images/github-stats.svg", contents: ($stats | @base64)},
+                 {path: "images/top-langs.svg", contents: ($languages | @base64)}
+               ]}
+             }}}' | gh api graphql --input -

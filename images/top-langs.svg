@@ -1,230 +1,31 @@
-
-      <svg
-        width="350"
-        height="165"
-        viewBox="0 0 350 165"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        role="img"
-        aria-labelledby="descId"
-      >
-        <title id="titleId"></title>
-        <desc id="descId"></desc>
-        <style>
-          .header {
-            font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #fe428e;
-            animation: fadeInAnimation 0.8s ease-in-out forwards;
-          }
-          @supports(-moz-appearance: auto) {
-            /* Selector detects Firefox */
-            .header { font-size: 15.5px; }
-          }
-          
-    @keyframes slideInAnimation {
-      from {
-        width: 0;
-      }
-      to {
-        width: calc(100%-100px);
-      }
-    }
-    @keyframes growWidthAnimation {
-      from {
-        width: 0;
-      }
-      to {
-        width: 100%;
-      }
-    }
-    .lang-name {
-      font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
-      fill: #a9fef7;
-    }
-    .stagger {
-      opacity: 0;
-      animation: fadeInAnimation 0.3s ease-in-out forwards;
-    }
-    #rect-mask rect{
-      animation: slideInAnimation 1s ease-in-out forwards;
-    }
-    .lang-progress{
-      animation: growWidthAnimation 0.6s ease-in-out forwards;
-    }
-    
-
-          
-    /* Animations */
-    @keyframes scaleInAnimation {
-      from {
-        transform: translate(-5px, 5px) scale(0);
-      }
-      to {
-        transform: translate(-5px, 5px) scale(1);
-      }
-    }
-    @keyframes fadeInAnimation {
-      from {
-        opacity: 0;
-      }
-      to {
-        opacity: 1;
-      }
-    }
-  
-          
-        </style>
-
-        
-
-        <rect
-          data-testid="card-bg"
-          x="0.5"
-          y="0.5"
-          rx="4.5"
-          height="99%"
-          stroke="#e4e2e2"
-          width="349"
-          fill="#141321"
-          stroke-opacity="1"
-        />
-
-        
-      <g
-        data-testid="card-title"
-        transform="translate(25, 35)"
-      >
-        <g transform="translate(0, 0)">
-      <text
-        x="0"
-        y="0"
-        class="header"
-        data-testid="header"
-      >Most Used Languages</text>
-    </g>
-      </g>
-    
-
-        <g
-          data-testid="main-card-body"
-          transform="translate(0, 55)"
-        >
-          
-    <svg data-testid="lang-items" x="25">
-      
-    <mask id="rect-mask">
-      <rect x="0" y="0" width="300" height="8" fill="white" rx="5"/>
-    </mask>
-    
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="0"
-          y="0"
-          width="293.01"
-          height="8"
-          fill="#DA5B0B"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="293.01"
-          y="0"
-          width="12.77"
-          height="8"
-          fill="#3572A5"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="295.78"
-          y="0"
-          width="12.35"
-          height="8"
-          fill="#00B4AB"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="298.13"
-          y="0"
-          width="10.9"
-          height="8"
-          fill="#e34c26"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="299.03"
-          y="0"
-          width="10.48"
-          height="8"
-          fill="#f1e05a"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="299.51"
-          y="0"
-          width="10.48"
-          height="8"
-          fill="#f34b7d"
-        />
-      
-
-    <g transform="translate(0, 25)">
-      <g transform="translate(0, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#DA5B0B" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Jupyter Notebook 97.67%
-      </text>
-    </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#3572A5" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 0.92%
-      </text>
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#00B4AB" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Dart 0.78%
-      </text>
-    </g>
-  </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#e34c26" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 0.30%
-      </text>
-    </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 0.16%
-      </text>
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#f34b7d" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C++ 0.16%
-      </text>
-    </g>
-  </g></g>
-    </g>
-  
-    </svg>
-  
-        </g>
-      </svg>
-    
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="236" viewBox="0 0 400 236" role="img" font-family="monospace">
+<title>Langages · volume de code</title>
+<rect width="400" height="236" rx="6" fill="#0c1c32"/>
+<text x="18" y="32" text-anchor="start" font-size="18" fill="#60e3c5">Langages · volume de code</text>
+<path d="M18 46H382" stroke="#325471"/>
+<text x="18" y="69" text-anchor="start" font-size="13" fill="#e5f2ff">Python</text>
+<text x="382" y="69" text-anchor="end" font-size="13" fill="#60e3c5">40,6%</text>
+<path d="M159 64h150" stroke="#203b54" stroke-width="7"/>
+<path d="M159 64h60.86" stroke="#60e3c5" stroke-width="7"/>
+<text x="18" y="92" text-anchor="start" font-size="13" fill="#e5f2ff">Dart</text>
+<text x="382" y="92" text-anchor="end" font-size="13" fill="#ffbf81">13,9%</text>
+<path d="M159 87h150" stroke="#203b54" stroke-width="7"/>
+<path d="M159 87h20.86" stroke="#ffbf81" stroke-width="7"/>
+<text x="18" y="115" text-anchor="start" font-size="13" fill="#e5f2ff">JavaScript</text>
+<text x="382" y="115" text-anchor="end" font-size="13" fill="#92bcff">13,3%</text>
+<path d="M159 110h150" stroke="#203b54" stroke-width="7"/>
+<path d="M159 110h19.89" stroke="#92bcff" stroke-width="7"/>
+<text x="18" y="138" text-anchor="start" font-size="13" fill="#e5f2ff">HTML</text>
+<text x="382" y="138" text-anchor="end" font-size="13" fill="#ff9985">12,1%</text>
+<path d="M159 133h150" stroke="#203b54" stroke-width="7"/>
+<path d="M159 133h18.21" stroke="#ff9985" stroke-width="7"/>
+<text x="18" y="161" text-anchor="start" font-size="13" fill="#e5f2ff">TypeScript</text>
+<text x="382" y="161" text-anchor="end" font-size="13" fill="#c9acff">7,6%</text>
+<path d="M159 156h150" stroke="#203b54" stroke-width="7"/>
+<path d="M159 156h11.44" stroke="#c9acff" stroke-width="7"/>
+<text x="18" y="184" text-anchor="start" font-size="13" fill="#e5f2ff">Autres</text>
+<text x="382" y="184" text-anchor="end" font-size="13" fill="#96dce9">12,5%</text>
+<path d="M159 179h150" stroke="#203b54" stroke-width="7"/>
+<path d="M159 179h18.74" stroke="#96dce9" stroke-width="7"/>
+<text x="18" y="218" text-anchor="start" font-size="11" fill="#b4c9df">Dépôts publics · hors forks et notebooks</text>
+</svg>

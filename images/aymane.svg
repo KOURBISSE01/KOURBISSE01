@@ -1,45 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 268" width="1120" height="268" role="img" aria-labelledby="title desc">
-  <title id="title">Aymane KOURBISSE — Du modèle à l’application.</title>
-  <desc id="desc">Intelligence artificielle à Casablanca, Maroc. Un réseau de points dessine une étoile inspirée du zellige marocain.</desc>
-  <defs>
-    <radialGradient id="ink" cx="80%" cy="45%" r="78%">
-      <stop stop-color="#123d48"/>
-      <stop offset=".52" stop-color="#0b2234"/>
-      <stop offset="1" stop-color="#091627"/>
-    </radialGradient>
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="11" cy="11" r="1.15" fill="#9bded7" opacity=".3"/>
-    </pattern>
-    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
-    <mask id="grid"><rect x="560" width="560" height="268" fill="url(#fade)"/></mask>
-    <clipPath id="edges"><rect width="1120" height="268" rx="22"/></clipPath>
-    <g id="petal" stroke-linejoin="round">
-      <path d="M0 -26 L-32 -77 L0 -109 L32 -77 Z" fill="#1ac9ae" fill-opacity=".09" stroke="#5fe2c8" stroke-width="1.6"/>
-      <path d="M0 -26 V-109 M-32 -77 H32 M0 -109 L-54 -131 -77 -77 M0 -109 L54 -131 77 -77" fill="none" stroke="#6cdad3" stroke-opacity=".55"/>
-      <path d="M-32 -77 0 -154 32 -77 M0 -109 0 -213 M-54 -131 0 -154 54 -131" fill="none" stroke="#82c3cf" stroke-opacity=".31"/>
-      <circle cy="-109" r="5" fill="#ffd397"/>
-      <circle cy="-77" r="2.7" fill="#70e4d4"/>
-      <circle cx="32" cy="-77" r="3.6" fill="#85f4df"/>
-      <circle cy="-26" r="3" fill="#dbfffa"/>
-      <circle cy="-154" r="3" fill="#69c0bd"/>
-    </g>
-    <g id="pair"><use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(45)"/></g>
-  </defs>
-  <g clip-path="url(#edges)">
-    <rect width="1120" height="268" fill="url(#ink)"/>
-    <rect width="1120" height="268" fill="url(#dots)" mask="url(#grid)"/>
-    <g transform="translate(910 134)">
-      <circle r="183" stroke="#78bdc8" stroke-opacity=".21" fill="none"/>
-      <circle r="130" stroke="#a4dedc" stroke-opacity=".42" stroke-dasharray="1 6" fill="none"/>
-      <use xlink:href="#pair"/><use xlink:href="#pair" transform="rotate(90)"/>
-      <use xlink:href="#pair" transform="rotate(180)"/><use xlink:href="#pair" transform="rotate(270)"/>
-      <path d="M0 -26 18 -18 26 0 18 18 0 26 -18 18 -26 0 -18 -18Z" fill="none" stroke="#a0f6eb"/>
-      <path d="M0 -14 4 -4 14 0 4 4 0 14 -4 4 -14 0 -4 -4Z" fill="#ffd397"/>
-    </g>
-    <g font-family="'Segoe UI', Arial, sans-serif">
-      <text x="57" y="66" fill="#7cebd3" font-size="19" font-weight="600" letter-spacing="3">IA  /  CASABLANCA, MAROC</text>
-      <text x="54" y="148" fill="#f7fbff" font-size="65" font-weight="700" letter-spacing="-2">Aymane KOURBISSE</text>
-      <text x="57" y="207" fill="#d2e2ef" font-size="34">Du modèle à l’application<tspan fill="#ffd397" font-weight="700">.</tspan></text>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 288 86" width="1152" height="344" shape-rendering="crispEdges" role="img" aria-labelledby="title">
+<title id="title">Le bureau d’Aymane, face à la mosquée Hassan II et à l’Atlantique, à Casablanca</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .light{animation:shine 2.4s steps(3) infinite alternate}.cursor{animation:shine 1s steps(2) infinite alternate}
+  .steam{animation:rise 3s steps(5) infinite}.sea{animation:drift 5s steps(4) infinite alternate}
+  @keyframes shine{to{opacity:.2}} @keyframes rise{to{transform:translateY(-5px);opacity:0}} @keyframes drift{to{transform:translateX(4px)}}
+}
+</style>
+<defs>
+  <pattern id="keys" width="4" height="2" patternUnits="userSpaceOnUse"><path fill="#83a6be" d="M0 0h3v1H0z"/></pattern>
+  <pattern id="windows" width="6" height="5" patternUnits="userSpaceOnUse"><path fill="#ffc789" d="M0 0h2v2H0z"/><path fill="#52839d" d="M3 0h2v2H3z"/></pattern>
+  <path id="star" fill="#fcdfad" d="M0 -2h1v2h2v1H1v2H0V1h-2V0h2z"/>
+  <path id="node" fill="#80fbe0" d="M-2 -2h5v5h-5z"/>
+  <path id="tower" fill="#142740" d="M0 0v-15h3v-2h7v2h4V0z"/>
+</defs>
+<!-- The old city and the Atlantic coast -->
+<path fill="#0b1932" d="M4 0h280v2h2v2h2v78h-2v2h-2v2H4v-2H2v-2H0V4h2V2h2z"/>
+<path fill="#12284b" d="M2 13h284v52H2z"/><path fill="#1b3963" d="M2 24h284v40H2z"/>
+<path fill="#365079" d="M2 33h284v24H2z"/><path fill="#745d84" d="M2 40h284v15H2z"/>
+<path fill="#cf8384" d="M2 46h284v8H2z"/><path fill="#ffb67b" d="M2 50h284v4H2z"/>
+<path fill="#47658a" d="M3 30h13v-2h9v2h9v1H3zM71 32h8v-2h17v2h12v1H71zM184 27h14v-2h16v2h14v1h-44zM244 39h8v-2h24v2h10v1h-42z"/>
+<path fill="#204869" d="M2 53h284v16H2z"/>
+<path fill="#347294" d="M2 54h284v1H2zM9 58h69v1H9zM181 59h69v1h-69zM239 61h42v1h-42z"/>
+<path class="sea" fill="#f0b088" d="M214 54h24v1h-24zM220 56h9v1h-9zM222 58h13v1h-13zM85 55h9v1h-9zM74 58h10v1H74zM20 61h11v1H20z"/>
+<path fill="#ffdb99" d="M216 8h9v1h3v2h2v3h2v8h-2v3h-2v2h-3v1h-9v-1h-3v-2h-2v-3h-1v-8h1v-3h2V9h3z"/>
+<path fill="#ebb57f" d="M213 19h3v2h-3zM222 24h3v2h-3zM215 22h2v2h-2z"/>
+<g class="light"><use xlink:href="#star" x="23" y="13"/><use xlink:href="#star" x="86" y="19"/><use xlink:href="#star" x="249" y="12"/><use xlink:href="#star" x="269" y="27"/></g>
+<path fill="#a9dee4" d="M11 6h1v1h-1zM14 21h1v1h-1zM36 18h1v1h-1zM63 6h1v1h-1zM72 23h2v1h-2zM97 8h1v1h-1zM131 5h1v1h-1zM163 9h1v1h-1zM196 12h1v1h-1zM205 5h1v1h-1zM237 20h1v1h-1zM263 9h1v1h-1zM280 17h1v1h-1z"/>
+<use xlink:href="#tower" x="2" y="56"/><use xlink:href="#tower" x="14" y="60"/><use xlink:href="#tower" x="68" y="57"/><use xlink:href="#tower" x="80" y="61"/><use xlink:href="#tower" x="187" y="56"/><use xlink:href="#tower" x="252" y="58"/><use xlink:href="#tower" x="272" y="55"/>
+<path fill="#12263f" d="M2 51h92v5H2zM21 52V41h7v-3h3v-2h7v2h3v3h18v-3h4v3h7v11zM244 55v-9h25v-3h17v13zM180 55V44h29v4h7v7z"/>
+<path fill="url(#windows)" d="M4 43h12v8H4zM24 45h20v7H24zM60 45h10v6H60zM72 43h8v7h-8zM190 46h15v6h-15zM250 47h33v6h-33z"/>
+<path fill="#101f38" d="M44 52V25h-1v-3h3v-6h2v-4h1V9h1v3h1v4h2v6h3v3h-1v27z"/>
+<path fill="#479c9c" d="M46 25h7v16h-7zM44 22h11v1H44zM47 16h5v2h-5zM29 39h11v2H29z"/>
+<path fill="#172c46" d="M47 27h2v11h-2zM50 27h2v11h-2z"/><path fill="#ffcf81" d="M49 9h1v2h-1zM49 19h1v2h-1zM45 23h9v1h-9zM48 43h3v7h-3z"/>
+<!-- Desk, books, mint and tea -->
+<path fill="#091527" d="M2 65h284v15H2z"/><path fill="#9b5757" d="M2 67h284v12H2z"/><path fill="#efaa70" d="M2 66h284v2H2zM3 78h282v1H3z"/>
+<path fill="#6d3d4d" d="M2 74h70v1H2zM210 70h76v1h-76zM18 81h252v1H18z"/>
+<path fill="#101c31" d="M40 62h38v8H40zM43 57h32v5H43zM46 52h28v5H46z"/>
+<path fill="#45b9ab" d="M41 63h35v5H41zM47 53h25v3H47z"/><path fill="#db7459" d="M44 58h30v4H44z"/><path fill="#ffe0ac" d="M45 64h31v3H45zM44 59h26v2H44zM50 54h22v1H50z"/>
+<path fill="#112139" d="M15 55h22v5h-2v10H17V60h-2z"/><path fill="#ef925d" d="M16 56h20v3H16zM19 60h14v8H19z"/><path fill="#ffe3a9" d="M20 61h2v5h-2z"/>
+<path fill="#278476" d="M25 56V40h3v5h4v-4h7v6h-5v3h-6v6zM25 52h-8v-3h-4v-8h5v3h4v3h3z"/><path fill="#68e4b0" d="M24 43h-3v-8h5v3h3v6h-5zM32 47v-3h4v-3h4v4h-4v2zM14 42h3v4h4v2h-5v-2h-2z"/>
+<path fill="#0d192c" d="M82 58h13v3h5v7h-5v3H82z"/><path fill="#69cebd" d="M83 59h11v10H83zM95 62h4v5h-4v-1h3v-3h-3z"/><path fill="#fcdb9a" d="M84 59h9v2h-9z"/>
+<path class="steam" fill="#ffead2" d="M85 56v-4h2v-3h1v4h-2v3zM90 55v-3h1v-3h2v4h-2v2z"/>
+<!-- AI workstation -->
+<path fill="#081226" d="M101 14h86v2h2v45h-2v2h-35v4h10v3h-36v-3h10v-4h-35v-2h-2V16h2z"/>
+<path fill="#4c8298" d="M101 16h86v44h-86zM137 63h14v4h-14z"/><path fill="#a2c5c5" d="M102 16h84v1h-84zM101 17h1v41h-1z"/>
+<path fill="#162e48" d="M103 18h82v41h-82z"/><path fill="#08172b" d="M105 20h78v36h-78z"/><path fill="#29506a" d="M105 20h78v5h-78z"/>
+<path fill="#ff9077" d="M107 21h2v2h-2z"/><path fill="#ffcf7d" d="M111 21h2v2h-2z"/><path fill="#6de9c6" d="M115 21h2v2h-2zM179 57h3v1h-3zM111 30h2v2h2v2h-2v2h-2v-2h2v-2h-2zM111 40h8v2h-8zM122 40h14v2h-14zM115 45h9v2h-9z"/>
+<path fill="#79a7ee" d="M117 33h16v2h-16zM127 45h12v2h-12zM115 50h15v1h-15z"/><path class="cursor" fill="#ffca81" d="M135 31h3v5h-3z"/>
+<path fill="none" stroke="#499ea4" d="M148 34 160 29 174 39 160 50 148 45 160 29V50L148 34 174 39 148 45"/>
+<use xlink:href="#node" x="148" y="34"/><use xlink:href="#node" x="148" y="45"/><use xlink:href="#node" x="160" y="29"/><use xlink:href="#node" x="160" y="50"/><path class="light" fill="#ffca81" d="M172 37h5v5h-5z"/>
+<path fill="#101b30" d="M108 71h72v2h2v2h2v3h-80v-3h2v-2h2zM193 71h7v2h2v4h-11v-4h2z"/><path fill="url(#keys)" d="M109 72h70v5h-70z"/><path fill="#ace4dd" d="M132 76h23v1h-23zM196 72h1v2h-1z"/>
+<!-- A sleeping ginger cat -->
+<path fill="#10182e" d="M210 71V52h3v2h3v2h7v-2h3v-2h3v5h3v-3h15v2h5v4h3v5h7v-6h5v9h-3v3h-6v2h-45v-2z"/>
+<path fill="#da7650" d="M225 70V59h7v-3h14v2h5v4h2v5h11v-6h2v6h-3v2h-6v2z"/>
+<path fill="#ffb568" d="M212 55h2v2h3v1h6v-1h3v-2h1v13h-2v2h-11v-2h-2zM231 60h3v-3h11v2h4v3h2v4h-20z"/>
+<path fill="#ba604a" d="M218 58h3v3h-3zM234 57h3v5h-3zM241 57h3v4h-3z"/>
+<path fill="#ffe1aa" d="M216 66h7v3h-7zM227 68h16v2h-16z"/><path fill="#142139" d="M214 64h4v1h-4zM222 64h4v1h-4zM219 66h2v1h-2z"/>
 </svg>

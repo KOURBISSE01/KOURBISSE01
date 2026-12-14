@@ -1,48 +1,52 @@
 <p align="center">
-  <a href="https://kourbisse01.github.io/portfolio/"><img src="./images/aymane.svg" width="100%" alt="Aymane KOURBISSE — Du modèle à l’application. Intelligence artificielle, Casablanca, Maroc." /></a>
+  <img src="images/aymane.svg" width="820" alt="Mon bureau en pixel art au coucher du soleil à Casablanca, entre la mosquée Hassan II et l’Atlantique."><br>
+  <img src="images/identity.svg" width="820" alt="Aymane KOURBISSE · IA appliquée, web et mobile">
 </p>
 
 <p align="center">
-  <a href="https://kourbisse01.github.io/portfolio/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/aymane-kourbisse/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:Aymane.kourbisse@gmail.com">Me contacter</a>
+  En <strong>Master d’Excellence en IA</strong> à Casablanca, je développe des applications qui reconnaissent des plats marocains, répondent aux étudiants et explorent les prix des annonces.<br>
+  Je cherche un <strong>stage ou une alternance en IA appliquée</strong>.
 </p>
 
-Je suis **développeur IA et étudiant en Master d’Excellence en intelligence artificielle** à Casablanca. Je cherche un **stage ou une alternance** en IA appliquée et en développement d’applications.
+<p align="center">
+  <a href="https://kourbisse01.github.io/portfolio/"><img src="images/portfolio.svg" width="146" alt="Mon portfolio"></a>
+  <a href="https://www.linkedin.com/in/aymane-kourbisse/"><img src="images/linkedin.svg" width="146" alt="LinkedIn d’Aymane Kourbisse"></a>
+  <a href="mailto:Aymane.kourbisse@gmail.com"><img src="images/contact.svg" width="146" alt="M’écrire par e-mail"></a>
+</p>
 
-J’aime partir d’un besoin que je connais. À la Faculté des Sciences Ben M’Sik, j’ai développé un assistant qui permet aux étudiants de retrouver les informations de la fac directement sur WhatsApp. Au Club des Jeunes Motivés, où je dirige la cellule IT, j’ai automatisé l’envoi des convocations aux candidats.
+<img src="images/titre-outils.svg" width="270" alt="Mes outils">
 
-## Projets sélectionnés
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,flask,react,nodejs,flutter,postgres,docker,git&amp;theme=dark" width="480" alt="Python, TensorFlow, scikit-learn, Flask, React, Node.js, Flutter, PostgreSQL, Docker et Git">
 
-### [NutriVision](https://github.com/BLD933/NutriVision) · 2ᵉ place au hackathon Build with Gemma 2026
+<img src="images/titre-projets.svg" width="270" alt="Projets">
 
-**Que contient mon assiette ?** Avec mon équipe, nous avons conçu un assistant qui reconnaît **70 catégories de plats marocains** sur photo. YOLOv8 repère les plats, puis Gemma explique leur apport nutritionnel en tenant compte du profil de l’utilisateur.
-
-`YOLOv8` `Gemma` `ChromaDB` `Flask` `React`
-
-### [Assistant WhatsApp de la FSBM](https://github.com/KOURBISSE01/Chatbot-Intelligent-WhatsApp-FSBM) · Projet de fin d’études
-
-**« Quelles formations propose ce département ? »** Rasa identifie la demande. Mon système de recherche documentaire (RAG) retrouve les passages pertinents dans les pages de la faculté et les transmet au modèle pour rédiger la réponse. Des scripts actualisent la base de connaissances.
-
-`Python` `Rasa` `sentence-transformers` `ChromaDB` `Groq` `Twilio`
-
-### [Marchés du Maroc](https://github.com/KOURBISSE01/marche-maroc) · Apprentissage automatique
-
-**Qu’est-ce qui explique le prix affiché dans une annonce ?** J’ai entraîné deux modèles distincts pour l’automobile et l’immobilier. Dans l’application, on peut explorer les annonces par ville, repérer les valeurs atypiques et voir quelles caractéristiques pèsent sur chaque estimation.
-
-`Python` `scikit-learn` `DBSCAN` `Streamlit` `Docker`
-
-## Autres projets en équipe
-
-- [**LUNAPOLE**](https://github.com/nasa-space-apps-2026/lunapole) · Pour le NASA Space Apps Challenge 2026, nous avons cartographié l’ensoleillement et la visibilité de la Terre depuis le pôle Sud lunaire avec les données de relief LOLA et les éphémérides SPICE.
-- [**NAJDDA**](https://github.com/BLD933/najdda) · Au hackathon GoMyCode × NVIDIA, nous avons créé un prototype d’orientation en santé qui dialogue en darija, en arabe, en français et en anglais avec LangGraph et Gemini.
+<p align="center">
+  <a href="https://github.com/BLD933/NutriVision"><img src="images/nutrivision.svg" width="264" alt="NutriVision · 2ᵉ au hackathon Build with Gemma 2026. Détection de 70 catégories de plats marocains avec YOLOv8 et analyse nutritionnelle avec Gemma."></a>
+  <a href="https://github.com/KOURBISSE01/Chatbot-Intelligent-WhatsApp-FSBM"><img src="images/fsbm.svg" width="264" alt="Assistant WhatsApp de la FSBM · Mon projet de fin d’études associe Rasa et la recherche documentaire avec ChromaDB et Groq."></a>
+  <a href="https://github.com/KOURBISSE01/marche-maroc"><img src="images/marche.svg" width="264" alt="Marchés du Maroc · Estimation et explication des prix des annonces automobiles et immobilières avec scikit-learn et Streamlit."></a>
+</p>
 
 <details>
-<summary><strong>Explorer mes projets en vision 3D, séries temporelles, mobile et automatisation</strong></summary>
+<summary><strong>Six autres projets, de l’imagerie médicale à l’exploration lunaire</strong></summary>
 
-- [BraTS Tumor Agent](https://github.com/KOURBISSE01/brats-tumor-agent) — Extraction de 11 biomarqueurs à partir de segmentations 3D d’IRM cérébrales et génération d’un rapport de recherche sourcé.
-- [Qualité de l’air à Delhi](https://github.com/KOURBISSE01/Pr-diction-de-la-Qualit-de-l-Air-par-Deep-Learning) — Prévision des concentrations de particules fines PM2,5 avec un réseau LSTM et alertes de pollution.
-- [Gestion d’événements](https://github.com/KOURBISSE01/Application-Mobile-de-Gestion-v-nementielle) — Suivi des présences par QR code et export des listes avec Flutter et Firebase.
-- [Convocations WhatsApp](https://github.com/KOURBISSE01/Automatisation-RPA-Bot-WhatsApp) — Préparation des données des candidats avec pandas et envoi de messages personnalisés avec Selenium.
+- [LUNAPOLE](https://github.com/nasa-space-apps-2026/lunapole) · Carte de l’ensoleillement et de la visibilité de la Terre au pôle Sud lunaire, réalisée en équipe pour le NASA Space Apps Challenge 2026.
+- [NAJDDA](https://github.com/BLD933/najdda) · Prototype d’orientation en santé en darija, arabe, français et anglais, développé en équipe au hackathon GoMyCode × NVIDIA.
+- [BraTS Tumor Agent](https://github.com/KOURBISSE01/brats-tumor-agent) · Extraction de 11 biomarqueurs à partir de segmentations 3D d’IRM cérébrales.
+- [Qualité de l’air à Delhi](https://github.com/KOURBISSE01/Pr-diction-de-la-Qualit-de-l-Air-par-Deep-Learning) · Prévision des concentrations de particules fines PM2,5 avec un réseau LSTM.
+- [Gestion d’événements](https://github.com/KOURBISSE01/Application-Mobile-de-Gestion-v-nementielle) · Suivi des présences par QR code avec Flutter et Firebase.
+- [Convocations WhatsApp](https://github.com/KOURBISSE01/Automatisation-RPA-Bot-WhatsApp) · J’ai automatisé l’envoi des convocations aux candidats du Club des Jeunes Motivés, où je dirige la cellule IT.
 
 </details>
+
+<img src="images/titre-activite.svg" width="270" alt="Activité">
+
+<img src="images/activite.svg" width="100%" alt="Mon calendrier de contributions GitHub sur douze mois, parcouru par un serpent en pixel art.">
+
+<img src="images/titre-stats.svg" width="270" alt="GitHub">
+
+<p align="center">
+  <a href="https://github.com/KOURBISSE01?tab=overview"><img src="images/github-stats.svg" width="398" alt="Activité GitHub sur les douze derniers mois"></a>
+  <a href="https://github.com/KOURBISSE01?tab=repositories"><img src="images/top-langs.svg" width="398" alt="Langages par volume de code dans mes dépôts publics, hors forks et notebooks"></a>
+</p>
+
+<p align="center"><img src="images/fin.svg" width="500" alt="Merci de ta visite !"></p>
